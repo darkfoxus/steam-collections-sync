@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" font-family="ui-monospace, 'JetBrains Mono', monospace">
+  <rect width="960" height="240" rx="16" fill="#0f141c"/>
+  <text x="48" y="104" font-size="54" font-weight="700" fill="#e6edf3">steam-sync</text>
+  <text x="50" y="145" font-size="17" fill="#8b98a9">non-Steam artwork + titles</text>
+  <text x="50" y="171" font-size="17" fill="#66c0f4">desktop → Wolf, over SSH</text>
+  <g fill="none" stroke-width="2.5">
+    <rect x="525" y="62" width="130" height="116" rx="12" stroke="#66c0f4"/>
+    <rect x="782" y="62" width="130" height="116" rx="12" stroke="#a78bfa"/>
+    <path d="M674 120H760m-12-10 12 10-12 10" stroke="#e6edf3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#66c0f4"><rect x="548" y="86" width="38" height="56" rx="5"/><rect x="594" y="86" width="38" height="24" rx="5" opacity=".65"/><rect x="594" y="118" width="38" height="24" rx="5" opacity=".35"/></g>
+  <g fill="#a78bfa"><rect x="805" y="86" width="38" height="56" rx="5"/><rect x="851" y="86" width="38" height="24" rx="5" opacity=".65"/><rect x="851" y="118" width="38" height="24" rx="5" opacity=".35"/></g>
+  <g font-size="13" text-anchor="middle" fill="#8b98a9">
+    <text x="590" y="203">fedora</text><text x="847" y="203">wolf</text><text x="717" y="100">push</text>
+  </g>
+</svg>
